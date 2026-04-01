@@ -2,14 +2,11 @@ import tkinter as tk
 from time import strftime
 
 root = tk.Tk()
-root.title('Digital Clock + Timer + Stopwatch')
-
-# Digital clock
+root.title('Digital Clock')
 
 def update_clock():
     string = strftime("%H:%M:%S %p\n%D\n%A")
     clock_label.config(text=string)
-    check_alarm()
     clock_label.after(1000, update_clock)
 
 
